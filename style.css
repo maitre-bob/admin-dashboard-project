@@ -73,6 +73,20 @@ body {
   align-items: center;
 }
 
+.group-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 500px;
+}
+
+.group-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 500px;
+}
+
 .search {
   display: flex;
   align-items: center;

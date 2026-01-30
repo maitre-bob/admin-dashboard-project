@@ -121,11 +121,22 @@ body {
   justify-content: space-between;
 }
 
+
 .card-icons {
   display: flex;
   justify-content: flex-end;
+  min-height: 20px;
   gap: 12px;
+  margin-top: auto;
 }
+
+.star-icon{
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
 
 /* SIDE INFO */
 .side-info {

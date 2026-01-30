@@ -104,6 +104,10 @@ body {
 }
 
 /* PROJECTS */
+
+h3{
+    padding-bottom: 20px;
+}
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
@@ -113,7 +117,7 @@ body {
 
 .card {
   background-color: white;
-  padding: 20px;
+  padding: 15px;
   border-left: 6px solid #f5b942;
   border-radius: 8px;
   display: flex;
@@ -142,16 +146,34 @@ body {
 .side-info {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 4px;
+}
+
+.boxs{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-auto-rows: minmax(160px, auto);
+  gap: 20px;
 }
 
 .box {
-  background-color: white;
-  padding: 5px;
+  display: flex;
+  flex-direction: column; 
+  background-color: rgb(255, 255, 255);
   border-radius: 8px;
+  padding: 16px;
+  gap: 8px; 
+}
+
+.announcement {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+}
+
+.divider {
+  height: 1px;
+  background-color: #9a9999;
+  width: 100%;
 }
 
 .trend {

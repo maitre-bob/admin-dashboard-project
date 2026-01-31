@@ -13,7 +13,7 @@ body {
 .icon {
   width: 25px;
   height: 25px;
-  
+  background-color: white;
   border-radius: 4px;
   display: inline-block;
   flex-shrink: 0;
@@ -124,6 +124,12 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.avatar-1 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
 }
 
 .boutons {
